@@ -1,5 +1,5 @@
 [tools]
-node = "18.20.5"
+node = "26.15.0"
 
 [settings.node]
 corepack = true
